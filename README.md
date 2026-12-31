@@ -2,7 +2,7 @@
 
 Drop your words and get a clean, square (1080×1080) quote image to post.
 
-Use it here: https://flowithpee.github.io/quote-images/
+Use it here: https://flowithpee-quotes.vercel.app/
 
 Add a name, a username, an image and your words. The picture updates as you type, and **Save image** gives you a PNG.
 
